@@ -65,7 +65,7 @@ Langkah-Langkah :
 ![22](https://user-images.githubusercontent.com/62321656/87065450-3bc75680-c23b-11ea-9a70-9d4460a8ad24.png)
 
 20.	Jika berhasil maka akan muncul peringatan salah seperti dibawah ini
-Gambar
+![23](https://user-images.githubusercontent.com/62321656/87070206-a5972e80-c242-11ea-9d91-4a9d612256d7.png)
 
 21.	Untuk Logout setelah berhasil masuk pada menu Login Form maka kita perlu menambahkan skrip seperti berikut
 ![24](https://user-images.githubusercontent.com/62321656/87065367-25b99600-c23b-11ea-8056-3269227e9c30.png)
@@ -75,7 +75,7 @@ Gambar
 ![26](https://user-images.githubusercontent.com/62321656/87065383-2a7e4a00-c23b-11ea-8025-ac3acb5b8ad0.png)
 
 23. maka hasilnya akan seperti berikut
-gambar
+![27](https://user-images.githubusercontent.com/62321656/87070198-a334d480-c242-11ea-8d55-1883a878d9f9.png)
 
 Sekian dan terimakasih. mohon maaf apabila ada kekurangan dalam pembuatan Tugas ini, karena saya pun masih belajar. semangat:)
 
