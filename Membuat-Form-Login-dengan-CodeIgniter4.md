@@ -74,3 +74,6 @@ Gambar
 22.	Untuk memberi tampilan nama user setelah berhasil login maka perlu menambahkan skrip seperti berikut
 ![26](https://user-images.githubusercontent.com/62321656/87065383-2a7e4a00-c23b-11ea-8025-ac3acb5b8ad0.png)
 
+23. maka hasilnya akan seperti berikut
+gambar
+
