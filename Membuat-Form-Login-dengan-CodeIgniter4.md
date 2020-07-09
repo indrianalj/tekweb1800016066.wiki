@@ -77,3 +77,5 @@ Gambar
 23. maka hasilnya akan seperti berikut
 gambar
 
+Sekian dan terimakasih. mohon maaf apabila ada kekurangan dalam pembuatan Tugas ini, karena saya pun masih belajar. semangat:)
+
